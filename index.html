@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Simulador de Piano</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1>Simulador de Piano</h1>
+      <p>
+        Clique nas teclas ou use o teclado do computador para tocar.
+        <span class="hint">
+          Brancas: A S D F G H J — Pretas: W E T Y U
+        </span>
+      </p>
+    </header>
+
+    <main class="keyboard-wrapper">
+      <section class="keyboard">
+        <div class="white-keys">
+          <!-- Teclas brancas (C4 a B4) -->
+          <div class="key white" data-note="C4" data-keyboard="A">
+            <span class="note-label">C</span>
+            <span class="key-label">A</span>
+          </div>
+          <div class="key white" data-note="D4" data-keyboard="S">
+            <span class="note-label">D</span>
+            <span class="key-label">S</span>
+          </div>
+          <div class="key white" data-note="E4" data-keyboard="D">
+            <span class="note-label">E</span>
+            <span class="key-label">D</span>
+          </div>
+          <div class="key white" data-note="F4" data-keyboard="F">
+            <span class="note-label">F</span>
+            <span class="key-label">F</span>
+          </div>
+          <div class="key white" data-note="G4" data-keyboard="G">
+            <span class="note-label">G</span>
+            <span class="key-label">G</span>
+          </div>
+          <div class="key white" data-note="A4" data-keyboard="H">
+            <span class="note-label">A</span>
+            <span class="key-label">H</span>
+          </div>
+          <div class="key white" data-note="B4" data-keyboard="J">
+            <span class="note-label">B</span>
+            <span class="key-label">J</span>
+          </div>
+        </div>
+
+        <!-- Teclas pretas (sustenidos) -->
+        <button class="key black black-pos-1" data-note="C#4" data-keyboard="W">
+          <span class="note-label">C#</span>
+          <span class="key-label">W</span>
+        </button>
+        <button class="key black black-pos-2" data-note="D#4" data-keyboard="E">
+          <span class="note-label">D#</span>
+          <span class="key-label">E</span>
+        </button>
+        <button class="key black black-pos-3" data-note="F#4" data-keyboard="T">
+          <span class="note-label">F#</span>
+          <span class="key-label">T</span>
+        </button>
+        <button class="key black black-pos-4" data-note="G#4" data-keyboard="Y">
+          <span class="note-label">G#</span>
+          <span class="key-label">Y</span>
+        </button>
+        <button class="key black black-pos-5" data-note="A#4" data-keyboard="U">
+          <span class="note-label">A#</span>
+          <span class="key-label">U</span>
+        </button>
+      </section>
+    </main>
+
+    <section class="controls">
+      <div class="waveform-group">
+        <label>Tipo de som:</label>
+        <button class="wave-btn active" data-wave="sine">Piano suave</button>
+        <button class="wave-btn" data-wave="triangle">Elétrico</button>
+        <button class="wave-btn" data-wave="square">Vintage</button>
+      </div>
+
+      <div class="volume-group">
+        <label for="volume">Volume:</label>
+        <input
+          type="range"
+          id="volume"
+          min="0"
+          max="100"
+          value="60"
+        />
+        <span id="volume-value">60%</span>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <small>Simulador de Piano • HTML + CSS + JavaScript • Projeto de estudo</small>
+    </footer>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
